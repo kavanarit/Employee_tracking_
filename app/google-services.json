@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "516577007172",
+    "project_id": "employeemanagementapp-cf43d",
+    "storage_bucket": "employeemanagementapp-cf43d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:516577007172:android:f57e482158d22fe89a8e11",
+        "android_client_info": {
+          "package_name": "com.example.sush"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCbWIwNxDrfoqtYVAGa3EuW4pRX__wUGxA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
